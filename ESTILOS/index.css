@@ -1,0 +1,1591 @@
+/* =====================================================================
+   INDEX.CSS - BabyShop
+   ===================================================================== */
+
+/* =====================================================
+   TIPOGRAFÍA
+   ===================================================== */
+
+/* TIPOGRAFIA EXTERNA (@FONT-FACE): NUNITO 400 */
+@font-face {
+    font-family: 'Nunito';
+    src: url('../FUENTES/nunito-400.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* TIPOGRAFIA EXTERNA (@FONT-FACE): NUNITO 700 */
+@font-face {
+    font-family: 'Nunito';
+    src: url('../FUENTES/nunito-700.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* TIPOGRAFIA EXTERNA (@FONT-FACE): NUNITO 800 */
+@font-face {
+    font-family: 'Nunito';
+    src: url('../FUENTES/nunito-800.woff2') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+.fuente-cargada,
+.fuente-cargada * {
+    font-family: 'Nunito', 'Segoe UI', sans-serif;
+}
+
+/* los emojis conservan su fuente original */
+.fuente-cargada .boton-hamburguesa {
+    font-family: 'Segoe UI Symbol', 'Segoe UI', sans-serif;
+}
+
+
+* {
+    box-sizing: border-box;
+    font-family: 'Nunito', 'Segoe UI', sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: white;
+}
+
+/* parte de arriba */
+
+.tabla-anuncios {
+    background-color: lightyellow;
+    table-layout: fixed;
+}
+
+.tabla-anuncios marquee {
+    display: block;
+    width: 100%;
+    overflow: hidden;
+}
+
+.barra-anuncios {
+    margin-right: 80px;
+    font-family: sans-serif;
+    font-size: 14px;
+}
+
+.botones-arriba {
+    width: 110px;
+    padding-right: 10px;
+    white-space: nowrap;
+}
+
+.boton-encabezado {
+    text-decoration: none;
+    font-size: 22px;
+    padding: 4px 7px;
+}
+
+/* logo */
+
+.logo-principal {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.logo-principal img {
+    width: 420px;
+    max-width: 90%;
+}
+
+.titulo-principal {
+    text-align: center;
+    color: #2c3e50;
+    font-family: sans-serif;
+    margin-top: 5px;
+}
+
+/* productos */
+
+.boton-catalogo {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* boton */
+
+.boton-turquesa {
+    display: inline-block;
+    padding: 6px 12px;
+    font-size: 16px;
+    color: white;
+    background-color: #17a2b8;
+    border: 1px solid #17a2b8;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.boton-turquesa:hover {
+    background-color: #138496;
+    border-color: #117a8b;
+}
+
+.li {
+    color: mediumturquoise;
+    font-family: sans-serif;
+    margin-bottom: 10px;
+}
+
+.boton-agregar {
+    background-color: #5c8297;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+/* boton agregar al carro */
+
+.form-agregar {
+    margin: 0;
+}
+
+/* nosotros */
+
+.contenedor {
+    width: 90%;
+    margin: 0 auto;
+}
+
+/* redes */
+
+.redes {
+    margin: 10px 0;
+}
+
+/* IMAGEN RESPONSIVA: .redes img */
+.redes img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    margin: 0 5px;
+}
+
+.libro-link img {
+    width: 150px;
+    max-width: 70%;
+    margin: 8px 0;
+}
+
+/* pie de pagina */
+
+footer {
+    text-align: center;
+    background-color: aliceblue;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+footer a {
+    color: blue;
+    text-decoration: none;
+}
+
+/* ---------- FLEXBOX: iconos de redes ---------- */
+
+/* FLEXBOX: .redes */
+.redes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ---------- FLEXBOX: beneficios ---------- */
+
+.beneficios,
+.categorias {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 15px;
+    text-align: center;
+}
+
+.beneficios h2,
+.categorias h2 {
+    color: #2c3e50;
+    font-size: 28px;
+}
+
+/* FLEXBOX: .contenedor-flex */
+.contenedor-flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.contenedor-flex .tarjeta {
+    flex: 1 1 220px;
+    background: aliceblue;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.contenedor-flex .tarjeta h3 {
+    color: #5c8297;
+    margin-top: 0;
+}
+
+.contenedor-flex .tarjeta p {
+    margin: 0;
+    font-size: 15px;
+}
+
+/* ---------- GRID: categorias ---------- */
+
+/* GRID LAYOUT: .contenedor-grid */
+.contenedor-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+/* FLEXBOX: .categoria */
+.categoria {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border: 2px solid #e1e8ed;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #2c3e50;
+}
+
+.categoria:hover {
+    border-color: mediumturquoise;
+    background-color: aliceblue;
+}
+
+.categoria span {
+    font-size: 40px;
+}
+
+.categoria h3 {
+    margin: 8px 0 4px 0;
+    color: blue;
+}
+
+.categoria p {
+    margin: 0;
+    color: gray;
+    font-size: 14px;
+}
+
+/* ---------- MEDIA QUERIES ---------- */
+
+/* MEDIA QUERY: TABLET (max-width: 800px) */
+@media screen and (max-width: 800px) {
+.titulo-principal { font-size: 28px; }
+
+.beneficios h2, .categorias h2 { font-size: 24px; }
+
+.contenedor-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* MEDIA QUERY: CELULAR (max-width: 600px) */
+@media screen and (max-width: 600px) {
+.titulo-principal { font-size: 22px; }
+
+.beneficios h2, .categorias h2 { font-size: 20px; }
+
+.contenedor-flex { flex-direction: column; }
+
+.contenedor-grid { grid-template-columns: 1fr; }
+}
+
+/* =====================================================
+   CARRUSEL
+   ===================================================== */
+
+#main {
+    margin-top: 15px;
+}
+
+.carrusel {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+    background-color: #555;
+}
+
+/* radio buttons */
+
+.carrusel input[type="radio"] {
+    display: none;
+}
+
+.carrusel-interior,
+.carrusel-slide {
+    position: absolute;
+    inset: 0;
+}
+
+/* slides */
+
+/* TRANSICION: .carrusel-slide */
+.carrusel-slide {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.8s ease, visibility 0.8s;
+}
+
+/* IMAGEN RESPONSIVA: .carrusel-slide img */
+.carrusel-slide img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.bloque { display: block; }
+
+.ancho-total   { width: 100%; }
+
+/* ----- texto del slide ----- */
+
+/* FLEXBOX: .carrusel .capa-texto */
+.carrusel .capa-texto {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(90deg, rgba(0,0,0,0.05), rgba(0,0,0,0.35));
+}
+
+.carrusel .capa-texto .contenedor {
+    width: 85%;
+    margin: 0 auto;
+}
+
+/* FLEXBOX: .carrusel .fila */
+.carrusel .fila {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.carrusel .columna-texto {
+    width: 50%;
+    text-align: right;
+    color: white;
+}
+
+.carrusel .columna-texto h1 {
+    font-size: 42px;
+    margin: 0 0 10px 0;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.carrusel .columna-texto p {
+    font-size: 17px;
+    line-height: 1.5;
+    margin: 0 0 20px 0;
+}
+
+/* TRANSICION: .boton-borde-blanco, .boton-babyshop */
+.boton-borde-blanco,
+.boton-babyshop {
+    display: inline-block;
+    padding: 9px 18px;
+    margin: 4px 0 4px 8px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.boton-borde-blanco {
+    color: white;
+    border: 2px solid white;
+}
+
+.boton-borde-blanco:hover {
+    background-color: white;
+    color: #2c3e50;
+}
+
+.boton-babyshop {
+    color: white;
+    background-color: #ff9a9e;
+    border: 2px solid #ff9a9e;
+}
+
+.boton-babyshop:hover {
+    background-color: #f5787e;
+    border-color: #f5787e;
+}
+
+/* ----- flechas ----- */
+
+.controles {
+    display: none;
+}
+
+/* FLEXBOX + TRANSICION: .carrusel-anterior, .carrusel-siguiente */
+.carrusel-anterior,
+.carrusel-siguiente {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 10%;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 40px;
+    opacity: 0.6;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.carrusel-anterior {
+    left: 0;
+    background: linear-gradient(90deg, rgba(0,0,0,0.3), transparent);
+}
+
+.carrusel-siguiente {
+    right: 0;
+    background: linear-gradient(270deg, rgba(0,0,0,0.3), transparent);
+}
+
+.carrusel-anterior:hover,
+.carrusel-siguiente:hover {
+    opacity: 1;
+}
+
+/* ----- puntos ----- */
+
+/* FLEXBOX: .carrusel-puntos */
+.carrusel-puntos {
+    position: absolute;
+    bottom: 15px;
+    left: 0;
+    right: 0;
+    z-index: 5;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* TRANSICION: .punto */
+.punto {
+    display: block;
+    width: 12px;
+    height: 12px;
+    border: 2px solid white;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.4s;
+}
+
+/* ===== MODO AUTOMATICO ===== */
+
+/* ANIMACION: #auto:checked ~ .carrusel-interior .carrusel-slide */
+#auto:checked ~ .carrusel-interior .carrusel-slide {
+    animation: carrusel-fade 15s infinite;
+}
+
+#auto:checked ~ .carrusel-interior .item2 { animation-delay: 5s; }
+
+#auto:checked ~ .carrusel-interior .item3 { animation-delay: 10s; }
+
+/* ANIMACION - FOTOGRAMAS (@KEYFRAMES): carrusel-fade */
+@keyframes carrusel-fade {
+    0%     { opacity: 0; visibility: hidden; }
+    4%     { opacity: 1; visibility: visible; }
+    33%    { opacity: 1; visibility: visible; }
+    37%    { opacity: 0; visibility: hidden; }
+    100%   { opacity: 0; visibility: hidden; }
+}
+
+/* puntos en modo automatico */
+
+/* ANIMACION: #auto:checked ~ .carrusel-puntos .punto */
+#auto:checked ~ .carrusel-puntos .punto {
+    animation: punto-activo 15s infinite;
+}
+
+#auto:checked ~ .carrusel-puntos .punto2 { animation-delay: 5s; }
+
+#auto:checked ~ .carrusel-puntos .punto3 { animation-delay: 10s; }
+
+/* ANIMACION - FOTOGRAMAS (@KEYFRAMES): punto-activo */
+@keyframes punto-activo {
+    0%, 33%   { background-color: white; }
+    34%, 100% { background-color: transparent; }
+}
+
+/* flechas en modo automatico */
+
+#auto:checked ~ .controles1 { display: block; }
+
+/* ===== MODO MANUAL ===== */
+
+#slide1:checked ~ .carrusel-interior .item1,
+#slide2:checked ~ .carrusel-interior .item2,
+#slide3:checked ~ .carrusel-interior .item3 {
+    opacity: 1;
+    visibility: visible;
+}
+
+#slide1:checked ~ .controles1,
+#slide2:checked ~ .controles2,
+#slide3:checked ~ .controles3 {
+    display: block;
+}
+
+#slide1:checked ~ .carrusel-puntos .punto1,
+#slide2:checked ~ .carrusel-puntos .punto2,
+#slide3:checked ~ .carrusel-puntos .punto3 {
+    background-color: white;
+}
+
+/* ----- carrusel responsive ----- */
+
+/* MEDIA QUERY: TABLET (max-width: 800px) */
+@media screen and (max-width: 800px) {
+.carrusel { height: 340px; }
+
+.carrusel .columna-texto { width: 75%; }
+
+.carrusel .columna-texto h1 { font-size: 32px; }
+}
+
+/* MEDIA QUERY: CELULAR (max-width: 600px) */
+@media screen and (max-width: 600px) {
+.carrusel { height: 260px; }
+
+.carrusel .fila { justify-content: center; }
+
+.carrusel .columna-texto { width: 100%; text-align: center; }
+
+.carrusel .columna-texto h1 { font-size: 24px; }
+
+.oculto-celular { display: none; }
+
+.boton-borde-blanco, .boton-babyshop { padding: 7px 12px; font-size: 13px; margin: 4px; }
+}
+
+/* =====================================================
+   NAVBAR
+   ===================================================== */
+
+.barra-menu {
+    background-color: #17a2b8;
+    border-top: 3px solid #5c8297;
+    border-bottom: 3px solid #5c8297;
+    margin-top: 10px;
+}
+
+.fijo-arriba {
+    position: sticky;     
+    top: 0;
+    z-index: 100;
+}
+
+/* FLEXBOX: .contenedor-menu */
+.contenedor-menu {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.barra-marca {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 10px 15px;
+}
+
+/* FLEXBOX: .menu-lista */
+.menu-lista {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-item {
+    position: relative;
+}
+
+/* TRANSICION: .menu-enlace */
+.menu-enlace {
+    display: block;
+    padding: 15px 16px;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    border-left: 1px solid #138496;
+    transition: background-color 0.3s;
+}
+
+.menu-enlace:hover,
+.menu-item.pagina-actual .menu-enlace {
+    background-color: #5c8297;
+}
+
+.menu-carrito {
+    background-color: #ff9a9e;
+}
+
+.menu-carrito:hover {
+    background-color: #f5787e !important;
+}
+
+/* submenu (desplegable) */
+
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 190px;
+    background-color: #5c8297;
+    border: 1px solid #4a6b7d;
+    z-index: 101;
+}
+
+.menu-desplegable:hover .submenu,
+.menu-desplegable:focus-within .submenu {
+    display: block;
+}
+
+.menu-desplegable:hover > .menu-enlace {
+    background-color: #5c8297;
+}
+
+.submenu-opcion {
+    display: block;
+    padding: 12px 18px;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* TRANSICION: .submenu-opcion:hover */
+.submenu-opcion:hover {
+    background-color: #4a6b7d;
+    padding-left: 24px;
+    transition: 0.2s;
+}
+
+/* boton hamburguesa */
+
+.boton-hamburguesa {
+    text-decoration: none;
+    display: none;
+    color: white;
+    font-size: 26px;
+    padding: 6px 15px;
+    cursor: pointer;
+}
+
+/* tablet */
+
+/* MEDIA QUERY: TABLET (max-width: 1000px) */
+@media screen and (max-width: 1000px) {
+.menu-lista { flex-wrap: wrap; justify-content: center; }
+
+.menu-contenido { width: 100%; }
+}
+
+/* celular */
+
+/* MEDIA QUERY: CELULAR (max-width: 600px) */
+@media screen and (max-width: 600px) {
+.boton-hamburguesa { display: block; }
+
+.menu-contenido {
+        display: none;
+        width: 100%;
+    }
+
+.barra-menu.menu-abierto .menu-contenido {
+        display: block;
+    }
+
+.menu-lista { flex-direction: column; }
+
+.menu-enlace { border-left: none; border-top: 1px solid #138496; }
+
+.submenu {
+        position: static;
+        border: none;
+    }
+
+.submenu-opcion { padding-left: 35px; }
+}
+
+/* =====================================================
+   LISTA LATERAL
+   ===================================================== */
+
+.lateral {
+    min-width: 200px;
+}
+
+.filtros {
+    background-color: aliceblue;
+    border: 1px solid #d6e9f5;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.filtros h3 {
+    margin: 0 0 10px 0;
+    text-align: center;
+    color: #2c3e50;
+    font-size: 17px;
+}
+
+.filtros > ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.filtros .li {
+    margin-bottom: 12px;
+}
+
+.filtros .li strong {
+    display: block;
+    color: white;
+    background-color: mediumturquoise;
+    padding: 5px 8px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.filtros .li ul {
+    list-style: none;
+    margin: 5px 0 0 0;
+    padding: 0 0 0 8px;
+}
+
+.filtros .li ul li {
+    padding: 2px 0;
+    font-size: 14px;
+}
+
+.filtros .li ul a {
+    color: #5c8297;
+    text-decoration: none;
+}
+
+.filtros .li ul a::before {
+    content: "› ";
+    color: mediumturquoise;
+    font-weight: bold;
+}
+
+.filtros .li ul a:hover {
+    color: blue;
+    text-decoration: underline;
+}
+
+/* =====================================================
+   PIE DE PAGINA
+   ===================================================== */
+
+/* FLEXBOX: .footer-columnas */
+.footer-columnas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.footer-col {
+    flex: 1 1 220px;
+}
+
+.footer-col h4 {
+    color: #2c3e50;
+    border-bottom: 2px solid mediumturquoise;
+    padding-bottom: 5px;
+    margin: 5px 0 10px 0;
+}
+
+.footer-col p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.footer-col ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-col li {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.footer-col a:hover {
+    text-decoration: underline;
+}
+
+.footer-col .redes {
+    justify-content: flex-start;
+}
+
+.mapa-footer {
+    width: 100%;
+    height: 200px;
+    border: 1px solid gray;
+}
+
+.footer-copy {
+    margin: 20px 0 0 0;
+    padding-top: 10px;
+    border-top: 1px solid #d6e9f5;
+    font-size: 14px;
+}
+
+/* =====================================================
+   CARRUSEL: IMAGENES
+   ===================================================== */
+
+/* IMAGEN RESPONSIVA: .carrusel */
+.carrusel {
+    height: auto;
+    aspect-ratio: 1916 / 821;
+}
+
+.carrusel .capa-texto {
+    align-items: flex-end;
+    padding-bottom: 45px;
+    background: none;
+}
+
+.carrusel .columna-texto {
+    width: 45%;
+    background-color: rgba(0, 0, 0, 0.45);
+    padding: 18px 22px;
+    border-radius: 10px;
+}
+
+.carrusel .columna-texto h1 {
+    font-size: 30px;
+}
+
+.carrusel .columna-texto p {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+/* ----- responsive ----- */
+
+/* MEDIA QUERY: TABLET (max-width: 800px) */
+@media screen and (max-width: 800px) {
+.carrusel { height: auto; }
+
+.carrusel .columna-texto { width: 60%; padding: 10px 14px; }
+
+.carrusel .columna-texto h1 { font-size: 20px; }
+
+.carrusel .capa-texto { padding-bottom: 30px; }
+}
+
+/* MEDIA QUERY: CELULAR (max-width: 600px) */
+@media screen and (max-width: 600px) {
+.footer-col { text-align: center; }
+
+.footer-col .redes { justify-content: center; }
+
+.carrusel { height: auto; }
+
+.carrusel .columna-texto { display: none; }
+}
+
+/* imagenes de la tabla de productos */
+
+/* IMAGEN RESPONSIVA: .lateral + td img */
+.lateral + td img {
+    object-fit: contain;
+}
+
+/* tablas de productos destacados en tablet y celular */
+
+/* MEDIA QUERY: TABLET (max-width: 800px) */
+@media screen and (max-width: 800px) {
+    .tabla-inicio,
+    .tabla-inicio > tbody,
+    .tabla-inicio > tbody > tr,
+    .tabla-inicio > tbody > tr > td {
+        display: block;
+        width: 100%;
+    }
+
+    .tabla-destacados,
+    .tabla-destacados > tbody {
+        display: block;
+        width: 100%;
+    }
+
+    /* FLEXBOX: .tabla-destacados tr */
+    .tabla-destacados tr {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .tabla-destacados td {
+        flex: 1 1 45%;
+    }
+}
+
+/* =====================================================
+   CARRUSEL EN PAUSA AL PASAR EL CURSOR
+   ===================================================== */
+
+#carrusel.pausado #auto:checked ~ .carrusel-interior .carrusel-slide,
+#carrusel.pausado #auto:checked ~ .carrusel-puntos .punto {
+    animation-play-state: paused;
+}
+
+/* =====================================================
+   MENÚ RESPONSIVO
+   ===================================================== */
+
+/* TRANSICION: .boton-hamburguesa */
+.boton-hamburguesa {
+    user-select: none;
+    transition: transform 0.3s;
+}
+
+/* TRANSFORMACION: .barra-menu.menu-abierto .boton-hamburguesa */
+.barra-menu.menu-abierto .boton-hamburguesa {
+    transform: rotate(90deg);
+}
+
+.submenu-opcion.actual {
+    background-color: #4a6b7d;
+}
+
+/* MEDIA QUERY: CELULAR (max-width: 600px) */
+@media screen and (max-width: 600px) {
+    /* en celular el submenú se abre con un toque */
+    .menu-desplegable:hover .submenu,
+    .menu-desplegable:focus-within .submenu {
+        display: none;
+    }
+
+    /* ANIMACION: .menu-desplegable.abierto .submenu, .menu-desplegable.abier… */
+    .menu-desplegable.abierto .submenu,
+    .menu-desplegable.abierto:hover .submenu,
+    .menu-desplegable.abierto:focus-within .submenu {
+        display: block;
+        animation: aparecer 0.25s ease;
+    }
+
+    /* ANIMACION: .barra-menu.menu-abierto .menu-contenido */
+    .barra-menu.menu-abierto .menu-contenido {
+        animation: aparecer 0.25s ease;
+    }
+}
+
+/* =====================================================
+   BOTÓN FLOTANTE "VOLVER ARRIBA"
+   ===================================================== */
+
+/* TRANSICION + TRANSFORMACION: .boton-arriba */
+.boton-arriba {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 150;
+    width: 46px;
+    height: 46px;
+    border: none;
+    border-radius: 50%;
+    background-color: #17a2b8;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: opacity 0.3s, transform 0.3s, visibility 0.3s, background-color 0.3s;
+}
+
+/* TRANSFORMACION: .boton-arriba.visible */
+.boton-arriba.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.boton-arriba:hover {
+    background-color: #5c8297;
+}
+
+/* =====================================================
+   VENTANA FLOTANTE
+   ===================================================== */
+
+.sin-scroll {
+    overflow: hidden;
+}
+
+/* FLEXBOX + ANIMACION: .ventana-fondo */
+.ventana-fondo {
+    position: fixed;
+    inset: 0;
+    z-index: 300;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    background-color: rgba(44, 62, 80, 0.55);
+    animation: aparecer 0.25s ease;
+}
+
+/* ANIMACION: .ventana */
+.ventana {
+    width: 100%;
+    max-width: 480px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background-color: white;
+    border-radius: 14px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+    animation: subir 0.3s ease;
+}
+
+/* FLEXBOX: .ventana-cabecera */
+.ventana-cabecera {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 14px 18px;
+    background-color: #17a2b8;
+    color: white;
+    border-radius: 14px 14px 0 0;
+    position: sticky;
+    top: 0;
+}
+
+.ventana-cabecera h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.ventana-cerrar {
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.25);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.ventana-cerrar:hover {
+    background-color: rgba(255, 255, 255, 0.45);
+}
+
+.ventana-cuerpo {
+    padding: 16px 20px;
+    color: #2c3e50;
+    line-height: 1.5;
+}
+
+/* FLEXBOX: .ventana-pie */
+.ventana-pie {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0 20px 18px 20px;
+}
+
+.boton-ventana {
+    padding: 9px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    border: 2px solid #5c8297;
+}
+
+.boton-ventana.principal {
+    background-color: #5c8297;
+    color: white;
+}
+
+.boton-ventana.principal:hover {
+    background-color: #4a6b7d;
+}
+
+.boton-ventana.secundario {
+    background-color: white;
+    color: #5c8297;
+}
+
+/* FLEXBOX: .ventana-producto */
+.ventana-producto {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px;
+    background-color: aliceblue;
+    border-radius: 10px;
+}
+
+/* IMAGEN RESPONSIVA: .ventana-producto img */
+.ventana-producto img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.ventana-producto small,
+.ventana-producto b,
+.ventana-producto span {
+    display: block;
+}
+
+.ventana-producto small {
+    color: gray;
+}
+
+.ventana-producto span {
+    color: #e74c3c;
+    font-weight: bold;
+    margin-top: 4px;
+}
+
+/* IMAGEN RESPONSIVA: .ventana-imagen */
+.ventana-imagen {
+    display: block;
+    width: 100%;
+    max-height: 220px;
+    object-fit: contain;
+    background-color: aliceblue;
+    border-radius: 10px;
+}
+
+.cupon-grande {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #17a2b8;
+    border: 2px dashed #17a2b8;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* =====================================================
+   AVISO FLOTANTE
+   ===================================================== */
+
+/* TRANSICION + TRANSFORMACION: .aviso */
+.aviso {
+    position: fixed;
+    left: 50%;
+    bottom: 24px;
+    z-index: 400;
+    max-width: 90%;
+    padding: 12px 20px;
+    border-radius: 30px;
+    background-color: #2c3e50;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    opacity: 0;
+    transform: translate(-50%, 20px);
+    transition: opacity 0.35s, transform 0.35s;
+}
+
+/* TRANSFORMACION: .aviso.visible */
+.aviso.visible {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+/* =====================================================
+   GLOBO CON LA CANTIDAD DEL CARRITO
+   ===================================================== */
+
+.globo-carrito {
+    display: inline-block;
+    min-width: 20px;
+    margin-left: 5px;
+    padding: 1px 6px;
+    border-radius: 10px;
+    background-color: #e74c3c;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* =====================================================
+   CUENTA REGRESIVA
+   ===================================================== */
+
+.contador-oferta {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 20px 15px;
+    text-align: center;
+    background: linear-gradient(135deg, #e8f7fa, #fdeef0);
+    border-radius: 14px;
+}
+
+.contador-oferta h2 {
+    margin: 0 0 5px 0;
+    color: #2c3e50;
+}
+
+.contador-oferta .saludo {
+    margin: 0 0 12px 0;
+    color: #5c8297;
+    font-weight: bold;
+}
+
+/* FLEXBOX: .reloj */
+.reloj {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.reloj div {
+    min-width: 80px;
+    padding: 10px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(23, 162, 184, 0.15);
+}
+
+.reloj span {
+    display: block;
+    font-size: 32px;
+    font-weight: 800;
+    color: #17a2b8;
+}
+
+.reloj small {
+    color: #5c8297;
+    font-weight: bold;
+}
+
+/* TRANSICION: .boton-copiar */
+.boton-copiar {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ff9a9e;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+/* TRANSFORMACION: .boton-copiar:hover */
+.boton-copiar:hover {
+    background-color: #f5787e;
+    transform: scale(1.05);
+}
+
+.promo-terminada {
+    font-weight: bold;
+    color: #5c8297;
+}
+
+/* MEDIA QUERY: CELULAR (max-width: 600px) */
+@media screen and (max-width: 600px) {
+    .reloj div { min-width: 64px; }
+
+    .reloj span { font-size: 24px; }
+}
+
+/* =====================================================
+   ANIMACIONES USADAS POR LOS COMPONENTES
+   ===================================================== */
+
+/* ANIMACION - FOTOGRAMAS (@KEYFRAMES): aparecer */
+@keyframes aparecer {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+/* ANIMACION - FOTOGRAMAS (@KEYFRAMES): subir */
+@keyframes subir {
+    /* TRANSFORMACION: from */
+    from { opacity: 0; transform: translateY(25px); }
+    /* TRANSFORMACION: to */
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* =====================================================
+   GIRO DE LA IMAGEN DEL PRODUCTO
+   ===================================================== */
+
+/* TRANSICION: .tabla-destacados td img */
+.tabla-destacados td img {
+    transition: transform 0.5s ease;
+}
+
+/* TRANSFORMACION: .tabla-destacados td:hover img */
+.tabla-destacados td:hover img {
+    transform: rotate(45deg) scale(0.72);
+}
+
+/* =====================================================
+   TARJETA QUE SOBRESALE
+   ===================================================== */
+
+/* TRANSICION: .tabla-destacados td */
+.tabla-destacados td {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* TRANSFORMACION: .tabla-destacados td:hover */
+.tabla-destacados td:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(44, 62, 80, 0.18);
+}
+
+/* =====================================================
+   SUBMENÚ AL ELEGIR UNA OPCIÓN
+   ===================================================== */
+
+.menu-item.menu-desplegable.recien-elegido .submenu {
+    display: none !important;
+}
+
+/* =====================================================
+   MENÚ EN LAPTOP: UNA SOLA FILA
+   ===================================================== */
+
+/* MEDIA QUERY: PANTALLA MEDIANA (min-width: 1001px) and (max-width: 1279px) */
+@media screen and (min-width: 1001px) and (max-width: 1279px) {
+    .menu-enlace {
+        padding: 15px 9px;
+        font-size: 12px;
+    }
+
+    .barra-marca {
+        font-size: 18px;
+        padding: 10px 6px;
+    }
+}
+
+/* =====================================================
+   MENÚ EN TABLET: BOTÓN HAMBURGUESA
+   ===================================================== */
+
+/* MEDIA QUERY: TABLET (min-width: 601px) and (max-width: 1000px) */
+@media screen and (min-width: 601px) and (max-width: 1000px) {
+    .boton-hamburguesa {
+        display: block;
+    }
+
+    .menu-contenido {
+        display: none;
+        width: 100%;
+    }
+
+    /* ANIMACION: .barra-menu.menu-abierto .menu-contenido */
+    .barra-menu.menu-abierto .menu-contenido {
+        display: block;
+        animation: aparecer 0.25s ease;
+    }
+
+    .menu-lista {
+        flex-direction: column;
+    }
+
+    .menu-enlace {
+        border-left: none;
+        border-top: 1px solid #138496;
+    }
+
+    .submenu {
+        position: static;
+        border: none;
+    }
+
+    .submenu-opcion {
+        padding-left: 35px;
+    }
+
+    .menu-desplegable:hover .submenu,
+    .menu-desplegable:focus-within .submenu {
+        display: none;
+    }
+
+    /* ANIMACION: .menu-desplegable.abierto .submenu, .menu-desplegable.abier… */
+    .menu-desplegable.abierto .submenu,
+    .menu-desplegable.abierto:hover .submenu,
+    .menu-desplegable.abierto:focus-within .submenu {
+        display: block;
+        animation: aparecer 0.25s ease;
+    }
+}
+
+/* =====================================================
+   CABECERA: LOGO Y BUSCADOR
+   ===================================================== */
+
+/* FLEXBOX: .logo-principal */
+.logo-principal {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px 40px;
+}
+
+/* FLEXBOX: .buscador-cabecera */
+.buscador-cabecera {
+    display: flex;
+    width: 380px;
+    max-width: 92%;
+    border: 2px solid #17a2b8;
+    border-radius: 25px;
+    overflow: hidden;
+    background-color: white;
+}
+
+.buscador-cabecera input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    padding: 10px 16px;
+    font-size: 15px;
+    outline: none;
+}
+
+/* TRANSICION: .buscador-cabecera button */
+.buscador-cabecera button {
+    border: none;
+    background-color: #17a2b8;
+    color: white;
+    font-weight: bold;
+    padding: 0 18px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.buscador-cabecera button:hover {
+    background-color: #138496;
+}
+
+.buscador-cabecera:focus-within {
+    box-shadow: 0 0 0 3px rgba(23, 162, 184, 0.25);
+}
+
+.oculto-visual {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+}
+
+/* =====================================================
+   TRANSFORMACIONES EN BOTONES
+   ===================================================== */
+
+/* TRANSICION: .boton-turquesa, .categoria, .boton-borde-blanco, .boton-ba… */
+.boton-turquesa,
+.categoria,
+.boton-borde-blanco,
+.boton-babyshop,
+.carrusel-anterior,
+.carrusel-siguiente,
+.boton-arriba,
+.ventana-cerrar,
+.boton-ventana.principal,
+.buscador-cabecera button {
+    transition: all 0.25s ease;
+}
+
+/* TRANSFORMACION: .boton-turquesa:hover, .categoria:hover, .boton-borde-blanc… */
+.boton-turquesa:hover,
+.categoria:hover,
+.boton-borde-blanco:hover,
+.boton-babyshop:hover,
+.boton-ventana.principal:hover,
+.buscador-cabecera button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(44, 62, 80, 0.18);
+}
+
+/* TRANSFORMACION: .boton-turquesa:active, .categoria:active, .boton-borde-bla… */
+.boton-turquesa:active,
+.categoria:active,
+.boton-borde-blanco:active,
+.boton-babyshop:active,
+.boton-ventana.principal:active,
+.buscador-cabecera button:active {
+    transform: translateY(0) scale(0.97);
+    box-shadow: none;
+}
+
+/* TRANSFORMACION: .carrusel-anterior:hover, .carrusel-siguiente:hover, .venta… */
+.carrusel-anterior:hover,
+.carrusel-siguiente:hover,
+.ventana-cerrar:hover {
+    transform: scale(1.15);
+}
+
+/* TRANSFORMACION: .boton-arriba.visible:hover */
+.boton-arriba.visible:hover {
+    transform: translateY(-4px);
+}
+
+/* TRANSFORMACION: .boton-turquesa:disabled:hover, .boton-borde-blanco:disable… */
+.boton-turquesa:disabled:hover,
+.boton-borde-blanco:disabled:hover,
+.boton-babyshop:disabled:hover,
+.carrusel-anterior:disabled:hover,
+.carrusel-siguiente:disabled:hover,
+.boton-arriba:disabled:hover,
+.ventana-cerrar:disabled:hover,
+.boton-ventana.principal:disabled:hover,
+.buscador-cabecera button:disabled:hover {
+    transform: none;
+    box-shadow: none;
+}
