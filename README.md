@@ -14,3 +14,5 @@
 ## Tecnologías
 HTML5, CSS3 y JavaScript puro (sin Bootstrap ni librerías externas).
 19 páginas web, cada una con su propio archivo CSS y JS.
+## Informe
+- [Informe final (PDF)](Informe_BabyShop.pdf)
